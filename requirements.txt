@@ -1,0 +1,4 @@
+mcp.py 的核心依賴
+
+rich
+coloredlogs

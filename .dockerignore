@@ -1,0 +1,35 @@
+忽略 Python 的快取檔案
+
+pycache/
+*.pyc
+*.pyo
+
+忽略日誌檔案
+
+*.log
+
+忽略 AI 生成的輸出目錄
+
+(我們會在 docker run 時動態掛載此目錄)
+
+/output/
+
+忽略 Git 檔案
+
+.git/
+.gitignore
+
+忽略 Docker 相關檔案
+
+.dockerignore
+Dockerfile
+
+忽略 README，它不需要在容器內
+
+README.md
+step-2-tutorial.md
+
+忽略 Python 虛擬環境 (如果有的話)
+
+.venv/
+venv/
